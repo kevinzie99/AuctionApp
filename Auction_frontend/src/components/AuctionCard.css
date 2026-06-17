@@ -1,0 +1,31 @@
+.auction-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  max-width: 400px;
+}
+
+.auction-card h2 {
+  margin: 0 0 8px 0;
+}
+
+.auction-card p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.auction-card button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+}
+
+.auction-card button:hover {
+  background-color: #555;
+}

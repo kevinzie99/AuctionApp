@@ -1,0 +1,104 @@
+.auction-detail-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 60px 20px 40px;
+  position: relative;
+}
+
+.back-button {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.auction-info {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.auction-info h1 {
+  margin-bottom: 8px;
+}
+
+.description {
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  font-size: 14px;
+  color: #777;
+}
+
+.highest-bid-banner {
+  text-align: center;
+  background-color: #333;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.bid-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.bid-form input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 200px;
+}
+
+.bid-form button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+}
+
+.bid-form button:hover {
+  background-color: #555;
+}
+
+.error-text {
+  color: red;
+  margin: 0;
+}
+
+.bid-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bid-item {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+.bid-amount {
+  font-weight: bold;
+}
+
+.bid-date {
+  color: #888;
+  font-size: 14px;
+}

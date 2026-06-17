@@ -1,0 +1,56 @@
+.login-page {
+  max-width: 350px;
+  margin: 80px auto 0;
+  padding: 20px;
+  text-align: center;
+}
+
+.login-page h1 {
+  margin-bottom: 24px;
+}
+
+.login-page input {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.error-text {
+  color: red;
+  margin: 8px 0;
+}
+
+.login-button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #333;
+  color: white;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  background-color: #555;
+}
+
+.register-link-button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #333;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.login-button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
